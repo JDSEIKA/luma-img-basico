@@ -8,14 +8,14 @@ entregó privadamente al usuario que lo solicitó no se publica aquí.
 **Política de versiones desde esta revisión:** la versión visible es **`2.9.0-REV001`**
 (base `2.9.0` + revisión de mantenimiento `REV001`). La base **2.9.0 no se cambia** hasta un
 cambio grande; de ahora en adelante solo mantenimiento (`REV001 → REV002 → …`). El equivalente
-numérico para Windows/.NET/MSIX es **`2.9.0.1`** (`REV001` = cuarto componente 1).
+numérico **Store-safe** para Windows/.NET/MSIX es **`2.9.0.0`** (revisión 0; mantenimiento en el 3.er componente: `REV001→2.9.0.0`, `REV002→2.9.1.0`). La Microsoft Store **prohíbe revisión ≠ 0**: el primer paquete `2.9.0.1` fue rechazado; el paquete corregido es `2.9.0.0`.
 
 ## Descargas
 
 | Arquitectura | Instalador | Tamaño | SHA-256 |
 |---|---|---:|---|
-| Windows x64 | [`Luma-Setup-Basico-2.9.0-REV001-x64.exe`](Luma-Setup-Basico-2.9.0-REV001-x64.exe) | 58 766 347 B (56,04 MiB) | `2EFE1F7980D35D4FBCE0CF1472715E2ACBCC52B31EEA3750FFF180F37448FF52` |
-| Windows ARM64 | [`Luma-Setup-Basico-2.9.0-REV001-arm64.exe`](Luma-Setup-Basico-2.9.0-REV001-arm64.exe) | 49 813 006 B (47,51 MiB) | `9A39D857084D8D04E3001E43A1A9C6F0D8E3B3D40AF29E763C5088441447230D` |
+| Windows x64 | [`Luma-Setup-Basico-2.9.0-REV001-x64.exe`](Luma-Setup-Basico-2.9.0-REV001-x64.exe) | 58 752 353 B (56,04 MiB) | `2A80B973249238869289EB0BFAA6B19A3552D4B976E488C15A69CE8E6708F168` |
+| Windows ARM64 | [`Luma-Setup-Basico-2.9.0-REV001-arm64.exe`](Luma-Setup-Basico-2.9.0-REV001-arm64.exe) | 49 818 203 B (47,51 MiB) | `E7C8524D5D52037EA09F885F86B04F37E4DB9434F2BF7E857C41B11F079A0C15` |
 
 Sumas en [`SHA256SUMS`](SHA256SUMS) y en cada archivo `.sha256`.
 
@@ -23,15 +23,15 @@ Sumas en [`SHA256SUMS`](SHA256SUMS) y en cada archivo `.sha256`.
 
 ```powershell
 Get-FileHash .\Luma-Setup-Basico-2.9.0-REV001-x64.exe -Algorithm SHA256
-# debe coincidir con 2EFE1F7980D35D4FBCE0CF1472715E2ACBCC52B31EEA3750FFF180F37448FF52
+# debe coincidir con 2A80B973249238869289EB0BFAA6B19A3552D4B976E488C15A69CE8E6708F168
 ```
 
 ## Novedades de esta revisión (2.9.0-REV001, 28/12/2026 · mantenimiento)
 
 - **Mantenimiento, sin cambios funcionales respecto a 2.9.0:** nueva etiqueta visible
-  **2.9.0-REV001** en app/Ajustes/idiomas/instaladores y equivalente numérico **2.9.0.1**
+  **2.9.0-REV001** en app/Ajustes/idiomas/instaladores y equivalente numérico **2.9.0.0**
   (metadatos PE/MSIX e Inno). La base queda congelada en 2.9.0.
-- **MSIX para la Store construidas** (2.9.0.1): x64 y ARM64, 95 extensiones, 23 licencias
+- **MSIX para la Store construidas** (2.9.0.0): x64 y ARM64, 95 extensiones, 23 licencias
   (incluidas las de TinyEXR.NET), `runFullTrust`, sin firmar (la Store re-firma); se subirán
   a Partner Center. **La MSIX publicada en la Store sigue siendo 2.7.0.0** hasta esa subida.
   El `.msixupload` contiene los dos `.msix` individuales (no se pudo generar `.msixbundle`
@@ -43,7 +43,7 @@ Get-FileHash .\Luma-Setup-Basico-2.9.0-REV001-x64.exe -Algorithm SHA256
   selector de conversión JPEG/PNG/**TIFF**/WebP/AVIF/JPEG XL y comparación maximizada de borde
   a borde.
 - **Versión 2.9.0-REV001** en app, Ajustes, 20 idiomas, scripts, instalador y manifiesto
-  MSIX (`2.9.0.1`); **mismo AppId/identidad** que 2.9.0/2.8.0/2.7.0: actualizar conserva
+  MSIX (`2.9.0.0`); **mismo AppId/identidad** que 2.9.0/2.8.0/2.7.0: actualizar conserva
   ajustes y catálogo.
 
 **Límites conocidos de EXR:** los EXR profundos muestran solo la primera muestra por píxel
@@ -53,7 +53,7 @@ ni gestión de cromaticidades. PSD/PSB muestran la imagen compuesta sin editar c
 capas se rechaza con error controlado. Multi-fotograma muestra el primero; el panel de
 metadatos no rellena dimensiones/bitDepth/colorSpace de formatos extendidos; XCF y los 4 RAW
 nuevos no tienen muestra real probada. La conversión sigue ofreciendo JPEG, PNG, TIFF, WebP,
-AVIF y JPEG XL. **MSIX 2.9.0.1:** sin firmar, sin `resources.pri`, sin WACK/instalación local
+AVIF y JPEG XL. **MSIX 2.9.0.0:** sin firmar, sin `resources.pri`, sin WACK/instalación local
 ejecutada; no subida aún a Partner Center. **Instaladores sin firma de código.**
 
 ## Incluido desde la entrega del 27/12/2026
