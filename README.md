@@ -8,8 +8,8 @@ fuente**: el código permanece en un repositorio privado.
 
 | Arquitectura | Instalador | Tamaño | SHA-256 |
 |---|---|---:|---|
-| Windows x64 | [`Luma-Setup-Basico-2.7.0-x64.exe`](Luma-Setup-Basico-2.7.0-x64.exe) | 58 530 209 B (55,82 MiB) | `05B15E251D5BAC3B9E2DF6DF9D3931EE061FB5BD3022785B54F6BB5F13364983` |
-| Windows ARM64 | [`Luma-Setup-Basico-2.7.0-arm64.exe`](Luma-Setup-Basico-2.7.0-arm64.exe) | 49 589 300 B (47,29 MiB) | `B79012AE4C593A7A4E78EB46688C1512853360E24B0CE1FB9420F1CEC73979D3` |
+| Windows x64 | [`Luma-Setup-Basico-2.7.0-x64.exe`](Luma-Setup-Basico-2.7.0-x64.exe) | 58 544 307 B (55,83 MiB) | `264E3E77369B1956BA433CC2B3D8E9B5B29E43DDCA0F9F5A4879D9960B1AAAB0` |
+| Windows ARM64 | [`Luma-Setup-Basico-2.7.0-arm64.exe`](Luma-Setup-Basico-2.7.0-arm64.exe) | 49 598 741 B (47,30 MiB) | `7C88CA68B9E52510CBC0B5046C5056898BF46E65B8169D90762C282C3FE4DDFE` |
 
 Sumas en [`SHA256SUMS`](SHA256SUMS) y en cada archivo `.sha256`.
 
@@ -17,10 +17,26 @@ Sumas en [`SHA256SUMS`](SHA256SUMS) y en cada archivo `.sha256`.
 
 ```powershell
 Get-FileHash .\Luma-Setup-Basico-2.7.0-x64.exe -Algorithm SHA256
-# debe coincidir con 05B15E251D5BAC3B9E2DF6DF9D3931EE061FB5BD3022785B54F6BB5F13364983
+# debe coincidir con 264E3E77369B1956BA433CC2B3D8E9B5B29E43DDCA0F9F5A4879D9960B1AAAB0
 ```
 
-## Novedades de esta entrega (27/12/2026)
+## Novedades de esta entrega (28/12/2026)
+
+Build del 28/12/2026 (reemplaza a la del 27/12/2026; el historial de git conserva los hashes anteriores).
+
+- **Selector de conversión reordenado:** JPEG, PNG, **TIFF**, WebP, AVIF y JPEG XL (TIFF por
+  encima de WebP).
+- **Comparación maximizada y de borde a borde:** la ventana de comparar se abre maximizada y
+  las fotos ocupan todo el área de visualización (sin margen ni padding; 2 px de separación
+  entre A y B).
+- **Nuevos formatos con los códecs ya incluidos (95 extensiones en total):** PSD/PSB, TGA, QOI,
+  OpenEXR, Radiance HDR, JPEG 2000, JPEG XR/HD Photo, DDS, ICO/CUR, PNM/Netpbm, PCX, FITS,
+  XBM, XPM, SGI, SUN Raster, VIFF, DPX, Cineon, WPG, PICT, PhotoCD, JNG, MNG, DIB, XCF (solo
+  lectura), APNG/PTIF y RAW K25/MDC/RMF/STI, además de los formatos ya soportados.
+  HDR/EXR/DPX se muestran en 8 bits sRGB; PSD/PSB sin capas; multi-fotograma muestra el primero.
+  La conversión sigue ofreciendo JPEG, PNG, TIFF, WebP, AVIF y JPEG XL.
+
+## Incluido desde la entrega del 27/12/2026
 
 - **Conversión a TIFF clásico sin pérdida** en «Convertir imágenes»: 8 bits/canal sRGB,
   alfa conservado, compresión ZIP y redimensionado opcional.
@@ -29,7 +45,7 @@ Get-FileHash .\Luma-Setup-Basico-2.7.0-x64.exe -Algorithm SHA256
   বাংলা, Русский, 日本語, Deutsch, Français, 한국어, Italiano, Türkçe, Tiếng Việt,
   Bahasa Indonesia, ไทย, Polski, Українська, فارسی.
 - Resto de funciones: visor rápido de fotografías y RAW, metadatos EXIF/IPTC/XMP,
-  comparación, impresión, presentación, etiquetas y conversión a JPEG/PNG/WebP/AVIF/JPEG XL/TIFF.
+  impresión, presentación, etiquetas y conversión a JPEG/PNG/WebP/AVIF/JPEG XL/TIFF.
   Las funciones exclusivas de Luma IMG Pro no están incluidas.
 
 ## Instalación
