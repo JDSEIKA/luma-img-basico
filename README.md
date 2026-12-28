@@ -5,6 +5,10 @@ Este repositorio contiene **únicamente los instaladores oficiales** de **Luma I
 fuente**: el código permanece en un repositorio privado. El ZIP reducido de fuentes que se
 entregó privadamente al usuario que lo solicitó no se publica aquí.
 
+**Política de privacidad:** [PRIVACIDAD.md](PRIVACIDAD.md) —
+<https://github.com/JDSEIKA/luma-img-basico/blob/main/PRIVACIDAD.md> (v1.2, 28/12/2026,
+Luma 2.9.0-REV001). URL para el campo «Privacy policy URL» de Microsoft Store.
+
 **Política de versiones desde esta revisión:** la versión visible es **`2.9.0-REV001`**
 (base `2.9.0` + revisión de mantenimiento `REV001`). La base **2.9.0 no se cambia** hasta un
 cambio grande; de ahora en adelante solo mantenimiento (`REV001 → REV002 → …`). El equivalente
@@ -88,7 +92,7 @@ ejecutada; no subida aún a Partner Center. **Instaladores sin firma de código.
 
 Luma es software gratuito bajo licencia **MIT**; los textos completos y los avisos de
 terceros se incluyen dentro de la instalación. El código fuente no se publica en este
-repositorio.
+repositorio. La política de privacidad pública es [PRIVACIDAD.md](PRIVACIDAD.md).
 
 ## Límites y auditoría
 
