@@ -8,8 +8,8 @@ fuente**: el código permanece en un repositorio privado.
 
 | Arquitectura | Instalador | Tamaño | SHA-256 |
 |---|---|---:|---|
-| Windows x64 | [`Luma-Setup-Basico-2.7.0-x64.exe`](Luma-Setup-Basico-2.7.0-x64.exe) | 58 544 307 B (55,83 MiB) | `264E3E77369B1956BA433CC2B3D8E9B5B29E43DDCA0F9F5A4879D9960B1AAAB0` |
-| Windows ARM64 | [`Luma-Setup-Basico-2.7.0-arm64.exe`](Luma-Setup-Basico-2.7.0-arm64.exe) | 49 598 741 B (47,30 MiB) | `7C88CA68B9E52510CBC0B5046C5056898BF46E65B8169D90762C282C3FE4DDFE` |
+| Windows x64 | [`Luma-Setup-Basico-2.7.0-x64.exe`](Luma-Setup-Basico-2.7.0-x64.exe) | 58 531 996 B (55,82 MiB) | `00FCF3381EC05A9135AA8A4F02A2397E9CFFC76680869510691A44CDD5D5F78F` |
+| Windows ARM64 | [`Luma-Setup-Basico-2.7.0-arm64.exe`](Luma-Setup-Basico-2.7.0-arm64.exe) | 49 597 253 B (47,30 MiB) | `89A040AF363F2A068D1C81CB10E84E925D37E63230F08214FEF25355A800D47A` |
 
 Sumas en [`SHA256SUMS`](SHA256SUMS) y en cada archivo `.sha256`.
 
@@ -17,12 +17,13 @@ Sumas en [`SHA256SUMS`](SHA256SUMS) y en cada archivo `.sha256`.
 
 ```powershell
 Get-FileHash .\Luma-Setup-Basico-2.7.0-x64.exe -Algorithm SHA256
-# debe coincidir con 264E3E77369B1956BA433CC2B3D8E9B5B29E43DDCA0F9F5A4879D9960B1AAAB0
+# debe coincidir con 00FCF3381EC05A9135AA8A4F02A2397E9CFFC76680869510691A44CDD5D5F78F
 ```
 
 ## Novedades de esta entrega (28/12/2026)
 
-Build del 28/12/2026 (reemplaza a la del 27/12/2026; el historial de git conserva los hashes anteriores).
+Build final del 28/12/2026, reconstruida tras la auditoría (reemplaza a la del 27/12 y a la previa
+a la auditoría; el historial de git conserva los hashes anteriores).
 
 - **Selector de conversión reordenado:** JPEG, PNG, **TIFF**, WebP, AVIF y JPEG XL (TIFF por
   encima de WebP).
@@ -32,8 +33,11 @@ Build del 28/12/2026 (reemplaza a la del 27/12/2026; el historial de git conserv
 - **Nuevos formatos con los códecs ya incluidos (95 extensiones en total):** PSD/PSB, TGA, QOI,
   OpenEXR, Radiance HDR, JPEG 2000, JPEG XR/HD Photo, DDS, ICO/CUR, PNM/Netpbm, PCX, FITS,
   XBM, XPM, SGI, SUN Raster, VIFF, DPX, Cineon, WPG, PICT, PhotoCD, JNG, MNG, DIB, XCF (solo
-  lectura), APNG/PTIF y RAW K25/MDC/RMF/STI, además de los formatos ya soportados.
-  HDR/EXR/DPX se muestran en 8 bits sRGB; PSD/PSB sin capas; multi-fotograma muestra el primero.
+  lectura), APNG/PTIF reales y RAW K25/MDC/RMF/STI, además de los formatos ya soportados.
+  HDR/EXR/DPX se vuelcan a 8 bits sin tone mapping ni conversión de color específica; PSD/PSB
+  muestran la imagen compuesta sin editar capas (no probado con capas/ajustes reales);
+  multi-fotograma muestra el primero; el panel de metadatos no rellena dimensiones/bitDepth/
+  colorSpace de los formatos extendidos; XCF y los 4 RAW nuevos no tienen muestra real probada.
   La conversión sigue ofreciendo JPEG, PNG, TIFF, WebP, AVIF y JPEG XL.
 
 ## Incluido desde la entrega del 27/12/2026
